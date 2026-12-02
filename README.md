@@ -17,6 +17,7 @@ Junior backend developer, builder of developer tools, and Rust fan. I enjoy turn
 | [PlayDL](https://github.com/ZethRise/PlayDL) | A Telegram bot for downloading Google Play APK files. | Python |
 | [CodeLookup-Skill](https://github.com/ZethRise/CodeLookup-Skill) | An agent skill that encourages broader project-context discovery before making changes. | TypeScript |
 | [Aethery](https://github.com/ZethRise/Aethery) | Aether Client for Android. | Kotlin |
+| [Ronami](https://github.com/ZethRise/Ronami) | Telegram Bot API Framework in Rust | Rust
 
 ## Tech I work with
 
